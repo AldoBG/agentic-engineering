@@ -78,4 +78,4 @@ docker compose run --rm app pytest
 ```
 
 ## Para detenerlo
-`Ctrl + C`, y luego `docker compose down`.
+`Ctrl + C`, y luego `docker compose down`.# repo-base-harnesseng
